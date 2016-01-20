@@ -1,3 +1,5 @@
+![VW Bild](http://images.vogel.de/vogelonline/bdb/973500/973592/sourceimage.jpg)
+
 **Volkswagen hat seine Organisation für die Fahrzeugentwicklung zum Jahresbeginn neu aufgestellt. Die unternehmerische Verantwortung für jedes Fahrzeugprojekt soll klar zuordenbar sein.**
 
 Volkswagen strukturiert ab diesem Jahr die Organisation der Fahrzeugentwicklung neu. Das betonte der Vorstandsvorsitzende Dr. Herbert Diess am Mittwoch (20. Januar) und will damit die funktionsübergreifende Zusammenarbeit sicherstellen. Von der Konzeption bis zum Ende des Lebenszyklus eines jeden Modells soll die Verantwortung für Technik, Qualität, Einhaltung der Kosten und Termine sowie die Verantwortung für die Wirtschaftlichkeit erstmals in nur noch einer Hand liegen Bisher waren die Verantwortlichkeiten in unterschiedliche Unternehmensbereiche verteilt und dort in einzelne Modellgruppen differenziert.
